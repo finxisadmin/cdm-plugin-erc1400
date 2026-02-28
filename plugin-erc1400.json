@@ -1,0 +1,10 @@
+{
+  "id": "cdm-plugin-erc1400",
+  "name": "ERC-1400 Security Token (Partitioned)",
+  "standard": "ERC-1400",
+  "version": "1.0.0",
+  "binding": "guice",
+  "installedAt": "2026-02-28T17:01:17.931Z",
+  "installedBy": "FINXIS CDM Workbench",
+  "network": "ethereum"
+}
